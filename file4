@@ -8,5 +8,6 @@ spec:
    -  name: c00
       image: ubuntu
       command: ["/bin/bash", "c", "while true; do echo hi-chirag; sleep 5 ; done"]
-      
-  
+      ports:
+      -  containerPort: 80
+       
